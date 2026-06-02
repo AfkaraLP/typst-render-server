@@ -1,0 +1,6 @@
+services:
+  typst-render-server:
+    build: .
+    ports:
+      - "16702:8080"
+    restart: unless-stopped

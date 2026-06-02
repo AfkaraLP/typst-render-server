@@ -16,7 +16,7 @@ async fn main() -> std::io::Result<()> {
         .expect("Port has to valid u16. (e.g. 8067)");
     eprintln!("listening on http://localhost:{port}");
     HttpServer::new(|| App::new().service(render))
-        .bind(("127.0.0.1", port))?
+        .bind(("0.0.0.0", port))?
         .run()
         .await
 }
